@@ -1,0 +1,6 @@
+Commit history (suggested):
+1. Add raw dataset (retail_sales.csv)
+2. Add initial notebook skeleton and README
+3. Add initial cleaning steps and date parsing fix
+4. Add charts and EDA outputs
+5. Final insights and formatting
